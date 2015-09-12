@@ -1,3 +1,5 @@
 Welcome to the BabyBluetooth wiki!
 
-[版本更新说明](https://github.com/coolnameismy/BabyBluetooth/wiki/版本更新说明.md)
+[历史版本](https://github.com/coolnameismy/BabyBluetooth/wiki/ch_verison.md)
+| [history verison](https://github.com/coolnameismy/BabyBluetooth/wiki/en_verison.md)
+
