@@ -6,6 +6,7 @@ if your app needs to run in background to perform certain Bluetooth-related task
 There are two Core Bluetooth background execution modes that an app may declare—one for apps implementing the central role, and another for apps implementing the peripheral role. If your app implements both roles, it may declare that it supports both background execution modes. The Core Bluetooth background execution modes are declared by adding the **UIBackgroundModes** key to your Info.plist file and setting the key’s value to an array containing one of the following strings:
 
 bluetooth-central—The app communicates with Bluetooth low energy peripherals using the Core Bluetooth framework.
+
 bluetooth-peripheral—The app shares data using the Core Bluetooth framework.
  
 
@@ -15,6 +16,7 @@ When an app that implements the central role includes the UIBackgroundModes key 
 Although you can perform many Bluetooth-related tasks while your app is in the background, keep in mind that scanning for peripherals while your app is in the background operates differently than when your app is in the foreground. In particular, when your app is scanning for device while in the background:
 
 The CBCentralManagerScanOptionAllowDuplicatesKey scan option key is ignored, and multiple discoveries of an advertising peripheral are coalesced into a single discovery event.
+
 If all apps that are scanning for peripherals are in the background, the interval at which your central device scans for advertising packets increases. As a result, it may take longer to discover an advertising peripheral.
 These changes help minimize radio usage and improve the battery life on your iOS device.
 
@@ -24,6 +26,7 @@ To perform certain peripheral role tasks while in the background, you must inclu
 In addition to allowing your app to be woken up to handle read, write, and subscription requests from connected centrals, the Core Bluetooth framework allows your app to advertise while in the background state. That said, you should be aware that advertising while your app is in the background operates differently than when your app is in the foreground. In particular, when your app is advertising while in the background:
 
 The CBAdvertisementDataLocalNameKey advertisement key is ignored, and the local name of peripheral is not advertised.
+
 All service UUIDs contained in the value of the CBAdvertisementDataServiceUUIDsKey advertisement key are placed in a special “overflow” area; they can be discovered only by an iOS device that is explicitly scanning for them.
 If all apps that are advertising are in the background, the frequency at which your peripheral device sends advertising packets may decrease.
 
