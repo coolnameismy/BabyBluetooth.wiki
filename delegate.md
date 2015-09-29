@@ -99,6 +99,7 @@ when  scan for a peripheral，or connected peripheral，it's into delegate on
                                      filter:(BOOL (^)(NSString *peripheralName))filter;
                                      
 
+
 ````
 
 ## delegate at channe

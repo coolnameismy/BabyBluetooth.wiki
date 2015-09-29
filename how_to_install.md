@@ -10,4 +10,4 @@ step2:import .h
 ````
 
 ##2 cocoapods
-not support for now
+to be soon

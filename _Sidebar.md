@@ -20,9 +20,9 @@
   * [链式方法/谓词](#谓词)
   * [链式方法/链式方法的顺序](#链式方法的顺序)
 
-###[[辅助方法]]
-  * [辅助方法/BabyRhythm](#user-content-BabyRhythm)
-
+###[[辅助类]]
+  * [辅助类/BabyRhythm](#user-content-BabyRhythm)
+  
 ###[[如何安装]]
 
 ###[[示例程序说明]]
