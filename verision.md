@@ -40,6 +40,7 @@
 ````
 - fix xcode7 waring
 - simplify readme，move some content to wiki
+- add background model support and introductions 
 - add runtime options for sacn,connect,discover service ...
 
 ````objc

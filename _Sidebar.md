@@ -54,7 +54,8 @@
   * [all delegate](delegate/#user-content-all-delegate)
   * [delegate at channel](delegate/#user-content-delegate-at-channel)
   * [default channel](delegate/#user-content-default-channel)
-
+### [[runtime_options_setting]]
+### [[background_model]]
 ###[[methor_in_serial]]
   * [verb](methor_in_serial/#user-content-verb)
   * [sequence](methor_in_serial/#user-content-sequence)
