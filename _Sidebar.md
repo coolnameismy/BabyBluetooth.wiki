@@ -35,41 +35,6 @@
 
 ---
 
-###[[usage]]
-  * [QuickExample](#user-content-QuickExample)
-  * [init](用法示例/#初始化)
-  * [scan for](用法示例/#搜索设备)
-  * [scan for then connect](用法示例/#搜索并连接设备)
-  * [connect direct](用法示例/#直接连接设备)
-  * [断开连接和取消扫描](用法示例/#断开连接和取消扫描)
-  * [获取一个characteristic的value和全部description及description的value](用法示例/#获取一个characteristic的value和全部description及description的value)
-  * [通知方式监听一个characteristic的值](用法示例/#通知方式监听一个characteristic的值)
-  * [取消通知](用法示例/#取消通知)
-
-###[[委托设置]]
-  * [示例](委托设置/#示例)
-  * [支持的委托方法](委托设置/#支持的委托方法)
-  * [委托方法的频道channel](委托设置/#委托方法的频道channel)
-  * [默认频道](委托设置/#默认频道)
-
-###[[链式方法]]
-  * [链式方法/谓词](#谓词)
-  * [链式方法/链式方法的顺序](#链式方法的顺序)
-
-###[[辅助方法]]
-  * [辅助方法/BabyRhythm](#user-content-BabyRhythm)
-
-###[[如何安装]]
-
-###[[示例程序说明]]
-
-###[[程序结构]]
-
-###[[兼容性]]
-
-###[[更新说明]]
-
-
 ###[usage](#usage)
   * [QuickExample](#user-content-QuickExample)
   * [init](#user-content-init)
@@ -91,7 +56,7 @@
 ###[methor in serial](#user-content-methor-in-serial) 
   * [verb](#user-content-verb)
   * [sequence](#user-content-sequence)
-  
+
 ###[how to install](#user-content-how-to-install)
 
 ###[demo explain](#user-content-demo-explain)
