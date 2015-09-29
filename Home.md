@@ -9,4 +9,9 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - 链式方法体，代码更简洁、优雅。
 - 通过channel切换区分委托调用，并方便切换
 
+- CoreBluetooth wrap，simple and eary for use.
+- CoreBluetooth is dependency on delegate ,and most times,call method at delegate then go into delegate,and over and over,it's messy.BabyBluetooth favor to using block.
+- call methor in a serial，it's  simple and graceful.
+- using channel switch blcoks in a group.
+
 当前版本v0.2
