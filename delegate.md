@@ -1,5 +1,3 @@
-# delegate
-
 ## example
 
 ````objc

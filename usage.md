@@ -1,5 +1,3 @@
-# usage
-
 ## QuickExample
 ```objc
 

@@ -1,4 +1,3 @@
-# how to install
 
 ##1 manual
 step1: let src folder‘s files import your project

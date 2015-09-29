@@ -1,5 +1,4 @@
 
-# project struct
 - BabyBluetooth: implement serial method, also is BabyBluetooth facade
 - Babysister： centralManager delegate calss ，it's handler serial method and implement dilter and block callback
 - BabySpeaker: implement chanel of block get and set

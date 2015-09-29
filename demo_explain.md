@@ -1,6 +1,3 @@
-
-# demo explain
-
 **BabyBluetoothExamples/BabyBluetoothAppDemo** :similar to lightblue ,implement by BabyBluetooch
 
 functionality

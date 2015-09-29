@@ -1,5 +1,3 @@
-#serial method
-
 ## verb 
 in baby.().().() ， the verb method and,then,with can improve code readability 。
 
