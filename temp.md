@@ -4,16 +4,6 @@
 =======================完善代码中英文注释和方法注释
 =======================去掉无用的变量
 =======================增加对notify的支持
-
-=======================增加对后台模式的支持
-后台模式：
-app进入background后，任然可以使用蓝牙设备，可以进行数据数据交互，扫描，连接等操作。为了支持后台模式，需要修改Info.plist文件
-Info.plist文件添加Required background modes键，并添加下面2个item
-1：bluetooth-central(App communicates using CoreBluetooth)
-2：bluetooth-peripheral(App shares data using CoreBluetooth)
-
-=======================babyBluetooth连接，扫描参数的支持
-
 ==============================================================================
 
 Central Manager Initialization Options
@@ -39,21 +29,6 @@ Bluetooth spec V4.0 Vol 3. Part C. Section 11.1.9
 
 One of the Service Solicitation AD types may be sent to invite other devices that expose one or more of the services specified in the Service Solicitation data to connect. The device should be in the undirected connectable mode and in one of the discoverable modes. This enables a Central providing one or more of these services to connect to this Peripheral, so that the Peripheral can use the services on the Central.
 ------------------------------
-
----------用法示例--------------
-[bleManager scanForPeripheralsWithServices:nil options:@{CBCentralManagerScanOptionAllowDuplicatesKey:@YES}];
-[bleManager scanForPeripheralsWithServices:nil options:@{CBCentralManagerScanOptionAllowDuplicatesKey:@YES,CBCentralManagerScanOptionSolicitedServiceUUIDsKey:services}];
- ----------------------------
- 
-Peripheral Connection Options
-NSString *const  CBConnectPeripheralOptionNotifyOnConnectionKey :当应用挂起时，如果有一个连接成功时，如果我们想要系统为指定的peripheral显示一个提示时，就使用这个key值。
-
-NSString *const  CBConnectPeripheralOptionNotifyOnDisconnectionKey :当应用挂起时，如果连接断开时，如果我们想要系统为指定的peripheral显示一个断开连接的提示时，就使用这个key值。
-
-NSString *const  CBConnectPeripheralOptionNotifyOnNotificationKey:
-当应用挂起时，使用该key值表示只要接收到给定peripheral端的通知就显示一个提
-
-
 
 =======================修改babyBluetooch的子类类名
 =======================计划增加对复杂操作的支持
