@@ -63,7 +63,7 @@
 
 ###[[project_struct]]
 
-###[[Compatibility]
+###[[Compatibility]]
 
 ###[[verision]]
 
