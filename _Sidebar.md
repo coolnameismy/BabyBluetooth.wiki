@@ -1,33 +1,33 @@
 
 [[用法示例]]
   * [[QuickExample]]
-  * [[初始化](用法示例/#初始化)]
-  * [[搜索设备](#搜索设备)]
-  * [[搜索并连接设备](#搜索并连接设备)]
-  * [[直接连接设备](#直接连接设备)]
-  * [[断开连接和取消扫描](#断开连接和取消扫描)]
-  * [获取一个characteristic的value和全部description及description的value](#获取一个characteristic的value和全部description及description的value)
-  * [通知方式监听一个characteristic的值](#通知方式监听一个characteristic的值)
-  * [取消通知](#取消通知)
-[委托设置](#委托设置)
+  * [初始化](用法示例/#初始化)
+  * [搜索设备](用法示例/#搜索设备)
+  * [[搜索并连接设备](用法示例/#搜索并连接设备)]
+  * [[直接连接设备](用法示例/#直接连接设备)]
+  * [[断开连接和取消扫描](用法示例/#断开连接和取消扫描)]
+  * [获取一个characteristic的value和全部description及description的value](用法示例/#获取一个characteristic的value和全部description及description的value)
+  * [通知方式监听一个characteristic的值](用法示例/#通知方式监听一个characteristic的值)
+  * [取消通知](用法示例/#取消通知)
+[[委托设置]]
   * [示例](#示例)
   * [支持的委托方法](#支持的委托方法)
   * [委托方法的频道channel](#委托方法的频道channel)
   * [默认频道](#默认频道)
-[链式方法](#链式方法) 
+[[链式方法]]
   * [谓词](#谓词)
   * [链式方法的顺序](#链式方法的顺序)
-[辅助方法](#辅助方法) 
+[[辅助方法]]
   * [BabyRhythm](#user-content-BabyRhythm)
-[如何安装](#如何安装)
-[示例程序说明](#示例程序说明)
-[程序结构](#程序结构)
-[兼容性](#兼容性)
-[后期更新](#后期更新)
-[蓝牙学习资源](#蓝牙学习资源)
-[期待](#期待)
+[[如何安装]]
+[[示例程序说明]]
+[[程序结构]]
+[[兼容性]]
+[[后期更新]]
+[[蓝牙学习资源]]
+[[期待]]
 
-
+---
 
 [usage](#usage)
   * [QuickExample](#user-content-QuickExample)
