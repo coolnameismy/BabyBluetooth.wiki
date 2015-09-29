@@ -14,4 +14,4 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - call methor in a serial，it's  simple and graceful.
 - using channel switch blcoks in a group.
 
-当前版本v0.2
+当前版本v0.3
