@@ -10,6 +10,3 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - 通过channel切换区分委托调用，并方便切换
 
 当前版本v0.2
-
-The full documentation of the project is available on its wiki.
-# [english readme link,please click it!](https://github.com/coolnameismy/BabyBluetooth/blob/master/README_en.md)
