@@ -1,39 +1,40 @@
 ## QuickExample
+
 ```objc
 
-//import header file
+//导入.h文件和系统蓝牙库的头文件
 #import "BabyBluetooth.h"
+//定义变量
+BabyBluetooth *baby;
 
 -(void)viewDidLoad {
     [super viewDidLoad];
 
-    //get babyBluetooth instance
+    //初始化BabyBluetooth 蓝牙库
     baby = [BabyBluetooth shareBabyBluetooth];
-    //setting delegate
+    //设置蓝牙委托
     [self babyDelegate];
-    //just use it，no need wait CBCentralManagerStatePoweredOn
+    //设置委托后直接可以使用，无需等待CBCentralManagerStatePoweredOn状态
     baby.scanForPeripherals().begin();
 }
 
-//setting delegate
+//设置蓝牙委托
 -(void)babyDelegate{
 
-    //delegate of DiscoverToPeripherals
+    //设置扫描到设备的委托
     [baby setBlockOnDiscoverToPeripherals:^(CBCentralManager *central, CBPeripheral *peripheral, NSDictionary *advertisementData, NSNumber *RSSI) {
-        NSLog(@"discovered peripheral:%@",peripheral.name);
+        NSLog(@"搜索到了设备:%@",peripheral.name);
     }];
    
-    //Filter
-    //setting filter of discoverPeripheral
-    [baby setDiscoverPeripheralsFilter:^BOOL(NSString *peripheralsFilter) {
+    //过滤器
+    //设置查找设备的过滤器
+    [baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName) {
         //设置查找规则是名称大于1 ， the search rule is peripheral.name length > 1
-        if (peripheralsFilter.length >1) {
+        if (peripheralName.length >1) {
             return YES;
         }
         return NO;
     }];
-    
-
 }
   
 ```
