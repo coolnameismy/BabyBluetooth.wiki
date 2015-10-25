@@ -8,7 +8,8 @@
   * [断开连接和取消扫描](用法示例/#断开连接和取消扫描)
   * [获取一个characteristic的value和全部description及description的value](用法示例/#获取一个characteristic的value和全部description及description的value)
   * [通知方式监听一个characteristic的值](用法示例/#通知方式监听一个characteristic的值)
-  * [取消通知](用法示例/#取消通知)
+  * [获取centralManager和当前连接的peripheral](用法示例/#获取centralManager和当前连接的peripheral)
+  * [读取RSSi](用法示例/#读取RSSi)  
 
 ###[[委托设置]]
   * [示例](委托设置/#示例)
