@@ -1,11 +1,4 @@
-=======================添加当前扫描到的设备变化的委托
-=======================增加对rssi的支持
-- (void)peripheralDidUpdateRSSI:(CBPeripheral *)peripheral error:(nullable NSError *)error NS_DEPRECATED(NA, NA, 5_0, 8_0);
-- (void)peripheral:(CBPeripheral *)peripheral didReadRSSI:(NSNumber *)RSSI error:(nullable NSError *)error NS_AVAILABLE(NA, 8_0);
-
-
-
-
+======================setFilterOnConnetToPeripherals方法名错误的问题
 =======================完善代码中英文注释和方法注释
 =======================去掉无用的变量
 =======================修改babyBluetooch的子类类名
