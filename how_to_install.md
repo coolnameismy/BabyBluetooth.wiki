@@ -11,7 +11,7 @@ step2:import .h
 ##2 cocoapods
 step1:add the following line to your Podfile:
 ````
-pod 'BabyBluetooth','~> 0.3.0'
+pod 'BabyBluetooth','~> 0.4.0'
 ````
 
 step2:import .h
