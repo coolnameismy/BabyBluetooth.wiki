@@ -40,16 +40,6 @@
 ---
 
 ###[[usage]]
-  * [QuickExample](usage/#user-content-QuickExample)
-  * [init](usage/#user-content-init)
-  * [scan for](usage/#user-content-scan-for)
-  * [scan for then connect](usage/#user-content-scan-for-then-connect)
-  * [connect direct](usage/#user-content-connect-direct)
-  * [disconnect and cancel](usage/#user-content-disconnect-and-cancel)
-  * [services characteristic description](usage/#user-content-services-characteristic-description)
-  * [characteristic and value then description and there‘s value](usage/#user-content-characteristic and value then description-and-there‘s-value)
-  * [subscript of characteristic](usage/#user-content-subscript-of-characteristic)
-  * [unsubscript of characteristic](usage/#user-content-unsubscript-of-characteristic)
 
 ###[[delegate]]
   * [example](delegate/#user-content-example)
