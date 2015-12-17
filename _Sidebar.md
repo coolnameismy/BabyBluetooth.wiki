@@ -24,6 +24,8 @@
   * [链式方法/谓词](#谓词)
   * [链式方法/链式方法的顺序](#链式方法的顺序)
 
+###[[外设模式开发]]
+
 ###[[辅助类]]
   * [辅助类/BabyRhythm](#user-content-BabyRhythm)
   
@@ -58,6 +60,8 @@
 ###[[how_to_install]]
 
 ###[[demo_explain]]
+
+###[[project_struct]]
 
 ###[[project_struct]]
 
