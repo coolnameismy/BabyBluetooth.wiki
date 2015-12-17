@@ -1,3 +1,12 @@
+BabySister =>  BabyCentralManager
+
+babyCallBack =》 BabyCard
+babyOptions =》 BabysCandy
+BabySpeaker =>  
+BabyToy =>
+babyRaythm =>
+
+
 =======================设备断开后会不会自动重连
 =======================setFilterOnConnetToPeripherals方法名错误的问题
 =======================修改demo中代码初始化后调用方法的流程
