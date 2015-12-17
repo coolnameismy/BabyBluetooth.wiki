@@ -61,7 +61,7 @@
 
 ###[[demo_explain]]
 
-###[[peripheral_model]]
+### [[peripheral_model]]
 
 ###[[project_struct]]
 
