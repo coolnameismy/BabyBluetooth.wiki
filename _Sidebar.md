@@ -24,6 +24,8 @@
   * [链式方法/谓词](#谓词)
   * [链式方法/链式方法的顺序](#链式方法的顺序)
 
+###[[外设模式开发]]
+
 ###[[辅助类]]
   * [辅助类/BabyRhythm](#user-content-BabyRhythm)
   
@@ -49,7 +51,7 @@
 
 ### [[runtime_options_setting]]
 
-### [[background_model]]
+###[[background_model]]
 
 ###[[methor_in_serial]]
   * [verb](methor_in_serial/#user-content-verb)
@@ -58,6 +60,8 @@
 ###[[how_to_install]]
 
 ###[[demo_explain]]
+
+### [[peripheral_model]]
 
 ###[[project_struct]]
 
