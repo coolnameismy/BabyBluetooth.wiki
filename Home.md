@@ -18,6 +18,8 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 
 当前版本 0.5.0
 
+=======
+
 #feature
 
 - 1:CoreBluetooth wrap，simple and eary for use.
@@ -31,3 +33,4 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - 9:works with both central model and peripheral model
 
 current verison 0.5.0
+
