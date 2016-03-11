@@ -32,6 +32,11 @@ BabyBluetooth *baby;
     //filter
     //discover peripherals filter
     [baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName) {
+        // most common usage is discover for peripheral that name has common prefix
+        //if ([peripheralName hasPrefix:@"Pxxxx"] ) {
+        //    return YES;
+        //}
+        //return NO;
         //rule is periperal.name.length larger then 1
         peripheral.name length > 1
         if (peripheralName.length >1) {
