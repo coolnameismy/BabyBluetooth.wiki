@@ -31,7 +31,7 @@ BabyBluetooth *baby;
 
     //filter
     //discover peripherals filter
-    [baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName) {
+    [baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName, NSDictionary *advertisementData, NSNumber *RSSI) {
         // most common usage is discover for peripheral that name has common prefix
         //if ([peripheralName hasPrefix:@"Pxxxx"] ) {
         //    return YES;
@@ -95,7 +95,13 @@ referance
 
 //example：
 //filter of discover peripherals
-[baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName) {
+[baby setFilterOnDiscoverPeripherals:^BOOL(NSString *peripheralName, NSDictionary *advertisementData, NSNumber *RSSI) {
+    // most common usage is discover for peripheral that name has common prefix
+    //if ([peripheralName hasPrefix:@"Pxxxx"] ) {
+    //    return YES;
+    //}
+    //return NO;
+    //rule is periperal.name.length larger then 1
     //设置查找规则是名称大于1 ， the search rule is peripheral.name length > 2
     if (peripheralName.length >2) {
         return YES;

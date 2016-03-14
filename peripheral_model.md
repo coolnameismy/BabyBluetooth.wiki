@@ -32,6 +32,8 @@ BabyBluetooth *baby;
     [self babyDelegate];
     //let peripheral add services and start advertising
     baby.bePeripheral().addServices(@[s1,s2]).startAdvertising();
+    //start with name (note,the peripheral.name is only decide by hardwave,only we can modify is CBAdvertisementDataLocalNameKey in the peripharal advertising)
+    //baby.bePeripheralWithName(@"Name of yours").addServices(@[s1,s2]).startAdvertising();
 }
 
 //set baby peripheral model delegate
