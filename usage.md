@@ -127,7 +127,7 @@ referance
     */
     //1:setting filter
      __block BOOL isFirst = YES;
-    [baby setFilterOnConnetToPeripherals:^BOOL(NSString *peripheralName) {
+    [baby setFilterOnConnectToPeripherals:^BOOL(NSString *peripheralName) {
         //rule：first peripheral and name start with "AAA"
         if(isFirst && [peripheralName hasPrefix:@"AAA"]){
             isFirst = NO;
