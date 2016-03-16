@@ -442,4 +442,32 @@ NSData *data = [NSData dataWithBytes:&b length:sizeof(b)];
 
 ````
    
+## re-connect for peripheral
+
+sometimes we want reconnect peripheral when it disconnect, you can use `centralManager connectPeripheral` methord on delegate of `didDisconnectPeripheral`
+
+### example：
+
+````objc
+    //断开连接的委托
+    [self.baby setBlockOnDisconnect:^(CBCentralManager *central, CBPeripheral *peripheral, NSError *error) {
+        NSLog(@"设备：%@--断开连接",peripheral.name);
+       [weakSelf.baby.centralManager connectPeripheral:peripheral options:nil];
+    }];
+     //core bluetooth delegate
+    - (void)centralManager:(CBCentralManager *)central didDisconnectPeripheral:(CBPeripheral *)peripheral error:(NSError *)error {
+    }
+````
+
+### baby re-connect
+>  newest baby support reconnect for perpheral
+
+````
+     [baby AutoReconnect:peripheral];
+````
+
+set a peripheral object , if this disconnect ,and it will auto reconnect
+
+you also can use ` [baby AutoReconnectCancel:peripheral]; ` to cancel it!
+
 
