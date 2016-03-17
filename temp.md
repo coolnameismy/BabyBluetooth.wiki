@@ -4,13 +4,10 @@
 =======================设置一个log打印或不打印的开关
 =======================去掉无用的变量
 =======================增加一个和检验工具方法http://www.jianshu.com/p/a5e25206df39
-
-
 ======================
 (NSArray *)retrievePeripheralsWithIdentifiers:(NSArray *)identifiers
 (NSArray *)retrieveConnectedPeripheralsWithServices:(NSArray *)serviceUUIDs 第一个只要是当前手机曾经连接过的CBPeripheral 可以通过UUID属性直接获取对象。 第二个只要是当前手机连接着的CBPeripheral对象，可以通过Service UUID来直接获取对象，注意就算不是当前的APP连接的也是可以获取到，如果不用这个API，有可能设备被当前手机连着，去扫描会扫描不到。 因为没有扫描步骤，这两个API可以大大减少连接设备的时间，同时也可以节约手机的能耗（虽然这点能耗没有卵用） 建议实现这两个方法，第二个比较简单，第一个需要用到本地存储，略复杂。
 ======================
-
 =======================增加对复杂操作的支持
 ======================= 
 1：添加重启设备功能
