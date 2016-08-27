@@ -16,7 +16,9 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - 8:包含多种类型的demo和ios蓝牙开发教程
 - 9:同时支持蓝牙设备中心模式和外设模式（central model and peripheral model）
 
-当前版本 0.5.0
+当前版本 0.7.0
+
+[更新说明](https://github.com/coolnameismy/BabyBluetooth/wiki/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E)
 
 =======
 
