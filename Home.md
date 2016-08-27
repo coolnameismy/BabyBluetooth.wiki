@@ -1,5 +1,5 @@
 
-![](http://images.jumppo.com/uploads/BabyBluetooth_logo.png)
+![](https://github.com/coolnameismy/BabyBluetooth/blob/master/logo.png)
 
 The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的蓝牙库，基于CoreBluetooth的封装，并兼容ios和mac osx.
 
@@ -21,7 +21,7 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 [更新说明](https://github.com/coolnameismy/BabyBluetooth/wiki/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E)
 
 
-![](qrcode.jpg)
+![](https://github.com/coolnameismy/BabyBluetooth/blob/master/qrcode.jpg)
 
 =======
 
