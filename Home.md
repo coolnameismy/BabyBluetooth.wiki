@@ -12,7 +12,7 @@ The easiest way to use Bluetooth (BLE )in ios,even bady can use. 简单易用的
 - 4:通过channel切换区分委托调用，并方便切换
 - 5:便利的工具方法
 - 6:完善的文档，且项目处于活跃状态，不断的更新中
-- 7:github上star最多的纯Bluetooch类库
+- 7:github上star最多的纯Bluetooth类库
 - 8:包含多种类型的demo和ios蓝牙开发教程
 - 9:同时支持蓝牙设备中心模式和外设模式（central model and peripheral model）
 
