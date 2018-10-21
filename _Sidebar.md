@@ -1,5 +1,5 @@
 
-###[[用法示例]]
+### [[用法示例]]
   * [QuickExample](用法示例/#user-content-QuickExample)
   * [初始化](用法示例/#初始化)
   * [搜索设备](用法示例/#搜索设备)
@@ -12,38 +12,38 @@
   * [读取rssi](用法示例/#读取rssi)  
   * [写characteristic和写description](用法示例/#写characteristic和写description)  
 
-###[[委托设置]]
+### [[委托设置]]
   * [示例](委托设置/#示例)
   * [支持的委托方法](委托设置/#支持的委托方法)
   * [委托方法的频道channel](委托设置/#委托方法的频道channel)
   * [默认频道](委托设置/#默认频道)
 
-###[[运行时参数的设置]]
-###[[后台模式]]
-###[[链式方法]]
+### [[运行时参数的设置]]
+### [[后台模式]]
+### [[链式方法]]
   * [链式方法/谓词](#谓词)
   * [链式方法/链式方法的顺序](#链式方法的顺序)
 
-###[[外设模式开发]]
+### [[外设模式开发]]
 
-###[[辅助类]]
+### [[辅助类]]
   * [辅助类/BabyRhythm](#user-content-BabyRhythm)
   
-###[[如何安装]]
+### [[如何安装]]
 
-###[[示例程序说明]]
+### [[示例程序说明]]
 
-###[[程序结构]]
+### [[程序结构]]
 
-###[[兼容性]]
+### [[兼容性]]
 
-###[[更新说明]]
+### [[更新说明]]
 
 ---
 
-###[[usage]]
+### [[usage]]
 
-###[[delegate]]
+### [[delegate]]
   * [example](delegate/#user-content-example)
   * [all delegate](delegate/#user-content-all-delegate)
   * [delegate at channel](delegate/#user-content-delegate-at-channel)
@@ -51,21 +51,21 @@
 
 ### [[runtime_options_setting]]
 
-###[[background_model]]
+### [[background_model]]
 
-###[[methor_in_serial]]
+### [[methor_in_serial]]
   * [verb](methor_in_serial/#user-content-verb)
   * [sequence](methor_in_serial/#user-content-sequence)
 
-###[[how_to_install]]
+### [[how_to_install]]
 
-###[[demo_explain]]
+### [[demo_explain]]
 
 ### [[peripheral_model]]
 
-###[[project_struct]]
+### [[project_struct]]
 
-###[[Compatibility]]
+### [[Compatibility]]
 
-###[[verision]]
+### [[verision]]
 
